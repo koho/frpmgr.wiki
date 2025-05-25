@@ -1,3 +1,15 @@
+You can edit a configuration by double-clicking an item in the configuration list. Any changes to a running configuration will cause the underlying service to be restarted.
+
+The configuration status is one of the following values:
+
+- Unknown
+- Started
+- Stopped
+- Starting
+- Stopping
+
+Please note that the "**Started**" status does not mean that the client has successfully connected to the server. It only indicates that the client process is running.
+
 ## Metadata
 
 Edit the configuration and navigate to the **Advanced** tab and click the **Metadata** link. In the pop-up dialog box, enter the key and value pairs.
