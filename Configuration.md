@@ -22,3 +22,7 @@ There're two deletion modes:
 - **Relative:** The configuration will be deleted after a certain number of days from the file modification date.
 
 To create a self-destructing configuration, edit the configuration and navigate to the Admin tab and select your preferred mode in the Auto Delete option. Enter a specific date or a certain number of days and press OK to complete the configuration.
+
+## Connect via proxy
+
+Edit the configuration and navigate to the **Connection** tab and click the **Advanced Options** link. In the pop-up dialog box, enter the proxy url (e.g., socks5://127.0.0.1:8080) in the **Proxy URL** field.
