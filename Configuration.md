@@ -1,16 +1,16 @@
 ## Metadata
 
-Edit the configuration and navigate to the Advanced tab and click the Metadata link. In the pop-up dialog box, enter the key and value pairs.
+Edit the configuration and navigate to the **Advanced** tab and click the **Metadata** link. In the pop-up dialog box, enter the key and value pairs.
 
 ## Convert INI to TOML
 
 TOML is the default format when you create a blank configuration. However, if you import a configuration from an external source, the final format is the same as the original.
 
-If you want to upgrade your legacy format, edit the configuration and navigate to the Advanced tab and deselect the "Use legacy format config file" option.
+If you want to upgrade your legacy format, edit the configuration and navigate to the **Advanced** tab and deselect the "Use legacy format config file" option.
 
 ## Disable auto-start
 
-Auto-start is the default behavior for all launched configurations. If you want to disable auto-start for a configuration, edit the configuration and navigate to the Advanced tab and select the "Disable auto-start at boot" option. If the operation is successful, the text color of the configuration name changes to blue.
+Auto-start is the default behavior for all launched configurations. If you want to disable auto-start for a configuration, edit the configuration and navigate to the **Advanced** tab and select the "Disable auto-start at boot" option. If the operation is successful, the text color of the configuration name changes to blue.
 
 ## Self-destructing configuration
 
@@ -21,7 +21,7 @@ There're two deletion modes:
 - **Absolute:** The configuration will be deleted on a specific date.
 - **Relative:** The configuration will be deleted after a certain number of days from the file modification date.
 
-To create a self-destructing configuration, edit the configuration and navigate to the Admin tab and select your preferred mode in the Auto Delete option. Enter a specific date or a certain number of days and press OK to complete the configuration.
+To create a self-destructing configuration, edit the configuration and navigate to the **Admin** tab and select your preferred mode in the **Auto Delete** option. Enter a specific date or a certain number of days and press OK to complete the configuration.
 
 ## Connect via proxy
 
