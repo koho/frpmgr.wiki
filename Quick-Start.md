@@ -6,7 +6,7 @@ A "**New Client**" dialog should appear and you need to provide the following in
 - **Server address**
 - **Server port**
 
-Navigate to the **Auth** tab and select the auth method you are using. For example, if the auth method is Token, put your token in the **Token** field.
+Navigate to the **Auth** tab and select the auth method you are using. For example, if the auth method is **Token**, put your token in the **Token** field.
 
 Press OK to complete the configuration. Now you can press the "**Start**" button to verify if the connection is working.
 
