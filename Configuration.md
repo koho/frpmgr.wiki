@@ -12,3 +12,13 @@ If you want to upgrade your legacy format, edit the configuration and navigate t
 
 Auto-start is the default behavior for all launched configurations. If you want to disable auto-start for a configuration, edit the configuration and navigate to the Advanced tab and select the "Disable auto-start at boot" option. If the operation is successful, the text color of the configuration name changes to blue.
 
+## Self-destructing configuration
+
+A self-destructing configuration is a special configuration that is automatically deleted after a certain amount of time, including process and logs, and is suitable for temporary use.
+
+There're two deletion modes:
+
+- **Absolute:** The configuration will be deleted on a specific date.
+- **Relative:** The configuration will be deleted after a certain number of days from the file modification date.
+
+To create a self-destructing configuration, edit the configuration and navigate to the Admin tab and select your preferred mode in the Auto Delete option. Enter a specific date or a certain number of days and press OK to complete the configuration.
