@@ -42,3 +42,14 @@ Edit the configuration and navigate to the **Connection** tab and click the **Ad
 ## Batch deletion
 
 To delete multiple configurations at once, hold down the Ctrl key and then click on each item you want to delete.
+
+## Create a copy
+
+You can copy a configuration by right-clicking the configuration name and selecting "**Create a Copy**".
+
+There're two options:
+
+- **All:** Copy the entire configuration, including proxies.
+- **Common only:** Only common options are copied, excluding proxies.
+
+Enter a new configuration name in the pop-up dialog box.
