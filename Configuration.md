@@ -38,3 +38,7 @@ To create a self-destructing configuration, edit the configuration and navigate 
 ## Connect via proxy
 
 Edit the configuration and navigate to the **Connection** tab and click the **Advanced Options** link. In the pop-up dialog box, enter the proxy url (e.g., socks5://127.0.0.1:8080) in the **Proxy URL** field.
+
+## Batch deletion
+
+To delete multiple configurations at once, hold down the Ctrl key and then click on each item you want to delete.
