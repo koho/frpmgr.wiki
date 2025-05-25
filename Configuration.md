@@ -10,7 +10,7 @@ If you want to upgrade your legacy format, edit the configuration and navigate t
 
 ## Disable auto-start
 
-Auto-start is the default behavior for all launched configurations. If you want to disable auto-start for a configuration, edit the configuration and navigate to the **Advanced** tab and select the "**Disable auto-start at boot**" option. If the operation is successful, the text color of the configuration name changes to blue.
+Auto-start is the default behavior for all launched configurations. If you want to disable auto-start for a configuration, edit the configuration and navigate to the **Advanced** tab and select the "**Disable auto-start at boot**" option. If the operation is successful, the text color of the configuration name changes to **blue**.
 
 ## Self-destructing configuration
 
