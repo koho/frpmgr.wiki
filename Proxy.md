@@ -43,3 +43,30 @@ The following operations are supported:
 - **Enable:** All selected proxies are disabled, otherwise this operation is disabled.
 - **Disable:** All selected proxies are enabled and at least one unselected proxy is enabled, otherwise this operation is disabled.
 - **Delete**
+
+## Import proxy
+
+This feature allows you to import a single proxy from the clipboard, its text must be in INI or TOML format.
+
+For example, a valid proxy in TOML format:
+
+```toml
+[[proxies]]
+name = "ssh"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 22
+remotePort = 6000
+```
+
+and a valid proxy in INI format:
+
+```ini
+[ssh]
+type = tcp
+local_ip = 127.0.0.1
+local_port = 22
+remote_port = 6000
+```
+
+Copy the text and right click on the proxy table and select the "**Import from Clipboard**" menu.
