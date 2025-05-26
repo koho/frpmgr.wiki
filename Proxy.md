@@ -23,3 +23,9 @@ To disable a proxy, click the **Disable** button above the proxy table and the t
 Please note that you can't disable all proxies. If the proxy table is not empty, at least one proxy is enabled.
 
 To enable a proxy, click the **Enable** button above the proxy table.
+
+## Port range
+
+Port ranges are only supported for proxy types tcp and udp. You can define multiple port ranges in the **Local Port** field and the **Remote Port** field, separated by commas.
+
+Please note that for each port range pair, the number of ports in the **Local Port** field must equal the number of ports in the **Remote Port** field.
