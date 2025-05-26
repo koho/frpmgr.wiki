@@ -23,7 +23,7 @@ You can import configuration in three ways:
 
 - **Import from File**: One or more configuration files or a ZIP file containing configuration files.
 - **Import from URL**: Similar to **Import from File**, but the files are downloaded via HTTP URLs.
-- **Import from Clipboard**: A configuration file in plain text format or a shared link starting with `frp://`.
+- **Import from Clipboard**: A configuration file in plain text format or a share link starting with `frp://`.
 
 ## Metadata
 
