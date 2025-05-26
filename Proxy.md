@@ -16,6 +16,10 @@ While the configuration is running, any changes to the proxy will trigger a hot 
 
 If a proxy reports an error, you can hover over the proxy name to view the error message. Also, if the proxy uses port ranges, you can find out which port the error is coming from based on the source of the error.
 
+## Show remote address
+
+Right-click the proxy table and select the "**Show Remote Address**" menu, a **Remote Address** column will be added to the proxy table.
+
 ## Enable or disable proxy
 
 To disable a proxy, click the **Disable** button above the proxy table and the text color and background color of the proxy will turn **gray**. The status of a disabled proxy is always unknown.
