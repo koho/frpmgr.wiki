@@ -10,6 +10,8 @@ Please note that the proxy status is only displayed while the configuration is r
 
 ## Hot reload
 
+While the configuration is running, any changes to the proxy will trigger a hot reload of the configuration. This means you can apply proxy changes to a running configuration without restarting the service and without losing other proxy state.
+
 ## Show error message
 
 If a proxy reports an error, you can hover over the proxy name to view the error message. Also, if the proxy uses port ranges, you can find out which port the error is coming from based on the source of the error.
