@@ -29,3 +29,13 @@ To enable a proxy, click the **Enable** button above the proxy table.
 Port ranges are only supported for proxy types tcp and udp. You can define multiple port ranges in the **Local Port** field and the **Remote Port** field, separated by commas.
 
 Please note that for each port range pair, the number of ports in the **Local Port** field must equal the number of ports in the **Remote Port** field.
+
+## Batch operations
+
+To operate multiple proxies at once, hold down the Ctrl key and then click on each item you want to operate.
+
+The following operations are supported:
+
+- **Enable:** All selected proxies are disabled, otherwise this operation is disabled.
+- **Disable:** All selected proxies are enabled and at least one unselected proxy is enabled, otherwise this operation is disabled.
+- **Delete**
