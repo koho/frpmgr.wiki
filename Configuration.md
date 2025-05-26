@@ -10,6 +10,21 @@ The configuration status is one of the following values:
 
 Please note that the "**Started**" status does not mean that the client has successfully connected to the server. It only indicates that the client process is running.
 
+## Import configuration
+
+The configuration file must be in one of the following formats:
+
+- TOML
+- JSON
+- YAML
+- INI
+
+You can import configuration in three ways:
+
+- **Import from File**: One or more configuration files or a ZIP file containing configuration files.
+- **Import from URL**: Similar to **Import from File**, but the files are downloaded via HTTP URLs.
+- **Import from Clipboard**: A configuration file in plain text format or a shared link starting with `frp://`.
+
 ## Metadata
 
 Edit the configuration and navigate to the **Advanced** tab and click the **Metadata** link. In the pop-up dialog box, enter the key and value pairs.
