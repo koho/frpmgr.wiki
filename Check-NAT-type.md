@@ -1,4 +1,4 @@
-Right-click the configuration list and select the "NAT Discovery" menu.
+Right-click the configuration list and select the "**NAT Discovery**" menu.
 
 In the pop-up dialog box, you can see your **NAT Type** and NAT **Behavior**.
 
