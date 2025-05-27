@@ -68,3 +68,11 @@ There're two options:
 - **Common only:** Only common options are copied, excluding proxies.
 
 Enter a new configuration name in the pop-up dialog box.
+
+## Share link
+
+A share link is a base64-encoded string of a configuration file, with the `frp://` identifier added at the beginning.
+
+**WARNING: The share link may contain secret keys, be cautious about posting it on public websites.**
+
+To copy the share link of the configuration, right-click the configuration and select the "**Copy Share Link**" menu.
