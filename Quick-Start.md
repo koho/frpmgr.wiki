@@ -1,4 +1,4 @@
-If you already have a configuration file, import the file by clicking the "**Import Config from File**" button. If not, click the "**New Config**" button to create a blank configuration.
+If you already have a configuration file, import the file by clicking the "**Import from File**" button. If not, click the "**New Config**" button to create a blank configuration.
 
 A "**New Client**" dialog should appear and you need to provide the following information in the **Basic** tab.
 
