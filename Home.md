@@ -41,7 +41,7 @@ Open a new issue and attach the error log.
 
 ## How to reinstall
 
-You may need to reinstall FRP Manager if your program was deleted by antivirus software. If a new version is available, you can just download the new version to upgrade. You can also rerun the installer for the currently installed version and select **Reinstall** in the pop-up dialog box.
+You may need to reinstall the software if your program was deleted by antivirus software. If a new version is available, you can just download the new version to upgrade. You can also rerun the installer for the currently installed version and select **Reinstall** in the pop-up dialog box.
 
 ## How to change the installation language
 
